@@ -75,7 +75,7 @@ rm -fr src/jansson
 sed -i '/+= -O0 -g/d' utils.mk src/libXNVCtrl/utils.mk
 
 # Change all occurrences of destinations in each utils.mk.
-sed -i -e 's|$(PREFIX)/lib|$(PREFIX)/%{_lib}|g' utils.mk src/libXNVCtrl/utils.mk
+sed -i -e 's|$(PREFIX)/lib\b|$(PREFIX)/%{_lib}|g' utils.mk src/libXNVCtrl/utils.mk
 
 %build
 export CFLAGS="%{optflags} -fPIC"
