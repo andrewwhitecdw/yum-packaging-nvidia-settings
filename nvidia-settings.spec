@@ -36,7 +36,7 @@ BuildRequires:  vulkan-headers
 Requires:       nvidia-libXNVCtrl%{?_isa} = %{?epoch}:%{version}-%{release}
 Requires:       nvidia-driver%{?_isa} = %{?epoch}:%{version}
 # Loaded at runtime
-Requires:       libvdpau%{?_isa} >= 0.9
+Requires:       libvdpau%{?_isa} >= 1.0
 
 Obsoletes:      nvidia-settings-desktop < %{?epoch}:%{version}-%{release}
 
